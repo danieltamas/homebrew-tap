@@ -1,6 +1,6 @@
 cask "macmax" do
-  version "0.5.0"
-  sha256 "fe2e65b6be5c6d2dbe97e66912232f2e0715ff480c200999d92eaca1114c6955"
+  version "0.5.1"
+  sha256 "274ea304ae00c0eb0227d1a15a2535a2bf24f19ab5be8bd68a52870eab8881f4"
 
   url "https://github.com/danieltamas/macmax/releases/download/v#{version}/MacMax-#{version}.zip"
   name "MacMax"
