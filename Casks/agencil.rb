@@ -1,6 +1,6 @@
 cask "agencil" do
-  version "0.8.4"
-  sha256 "964aa17d2bd045269018990a8fee00c7588a333c0c54da33cc6bb74df1d1ed60"
+  version "0.8.5"
+  sha256 "0e3fada230adc162b095cf2fc727c179212b6db5852ff7cb02ffba3a3cd3867d"
 
   url "https://github.com/danieltamas/agencil/releases/download/v#{version}/Agencil-#{version}-adhoc.zip"
   name "Agencil"
