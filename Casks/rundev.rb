@@ -1,6 +1,6 @@
 cask "rundev" do
-  version "0.4.7"
-  sha256 "32f9066457f0d3b22cf0705ddb0841b844a411cbf5f24b55c70d70655302e7e9"
+  version "0.4.8"
+  sha256 "aed12c7947c08245a4031e4fabcfdda7cfc03cde038a4a203b2a8aa168a363a9"
 
   url "https://github.com/danieltamas/run.dev/releases/download/v#{version}/RunDev-#{version}.zip"
   name "Run.dev"
