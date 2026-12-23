@@ -1,6 +1,6 @@
 cask "bton" do
-  version "0.46.4"
-  sha256 "34d1bb08f00d0f7ba66e41c3ae46de3319fdf4cc2854b9ccbc3b560a9daa7e88"
+  version "0.47.0"
+  sha256 "6ea3281151a19e66c632e11b8a0488b798416f413a938577190ee75e5313b5e1"
 
   url "https://github.com/danieltamas/bton/releases/download/v#{version}/Bton-#{version}.zip"
   name "Bton"
